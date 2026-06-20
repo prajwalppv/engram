@@ -7,7 +7,7 @@ requires-python = ">=3.13,<3.14"
 dependencies = [
     "mcp>=1.9.0",
     "pydantic>=2.7",
-    "pydantic-settings>=2.3",
+    "pydantic-settings>=2.14.2",
     "ruamel.yaml>=0.18",
     # Local, offline semantic recall (ONNX, no PyTorch). Pulled from PyPI at
     # install/first-run — never committed. The embedding model is pulled on first
